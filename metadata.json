@@ -1,0 +1,6 @@
+{
+  "name": "Esquiva Coches",
+  "description": "Un videojuego arcade de esquivar baches y otros vehículos en la carretera con velocidad progresiva.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
